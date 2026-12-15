@@ -1,6 +1,6 @@
 # Missing NULL check after allocation
 # CWE-476 | Severity: HIGH
-# File: linuxkm/lkcapi_ecdsa_glue.c line 1403
+# File: tests/unit-mcdc/mcdc_fault_alloc.h line 127
 
 **Risk:** Return value of malloc/realloc not checked for NULL. On allocation failure the program dereferences NULL, causing a crash or exploitable condition.
 
