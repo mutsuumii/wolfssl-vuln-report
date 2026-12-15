@@ -1,6 +1,6 @@
 # Use-after-free pattern
 # CWE-416 | Severity: HIGH
-# File: linuxkm/lkcapi_ecdsa_glue.c line 1472
+# File: src/ssl_certman.c line 437
 
 **Risk:** Freed pointer not immediately set to NULL. Dangling pointer reuse corrupts heap and can lead to code execution.
 
