@@ -1,6 +1,6 @@
 # Use-after-free pattern
 # CWE-416 | Severity: HIGH
-# File: linuxkm/lkcapi_ecdsa_glue.c line 729
+# File: tests/api/test_ossl_x509_info.c line 209
 
 **Risk:** Freed pointer not immediately set to NULL. Dangling pointer reuse corrupts heap and can lead to code execution.
 
